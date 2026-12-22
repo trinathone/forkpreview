@@ -1,0 +1,1 @@
+{"name":"demo","scripts":{"build":"node scripts/build.js && next build","postinstall":"node scripts/setup.js"}}
